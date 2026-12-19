@@ -1,0 +1,18 @@
+# Dhanial Enterprises — Business Profile
+- Full name: Dhanial Enterprises — Real Estate Consultants & Builders (also written Dhanial Enterprises®)
+- Representative / contact person: Bilal Ahmad (DHA Islamabad-Rawalpindi affiliates listing via AR Empires; branches.pk)
+- Team names on listings: Muhammad Shahroom (Zameen agent, agency shown as "Daniyal Enterprises", member since 2026) / Shahrome Raja (Facebook overseas post); Ali Mehfooz (Sector J plaza: 0330-5656561, 0320-0518694)
+- Taglines: "Your Trusted Real Estate Partner" · "Your Trust, Our Commitment" · "Buy | Sell | Invest With Confidence" · "Your trust, our responsibility"
+- Claims: Authorised DHA Dealer; 13+ Years of Trust & Experience; Authorized Dealer Housing Directorate GHQ Rawalpindi & DHA Islamabad (Lamudi/Zameen listings). Display only after client confirms current registration.
+- Positioning (profile description, paraphrased): sale & purchase of residential and commercial properties in DHA Islamabad, DHA Margalla Enclave, DHA Lahore & Karachi; transparent deals, verified options, trusted guidance; services to national and international (overseas Pakistani) clients.
+- Office: Office No. 2, 1st Floor, Jahangir Plaza, Street 22, Jinnah Avenue, Sector J, DHA Phase 2, Islamabad 44000. Coordinates from directory: 33.535593, 73.170441
+- Phone/WhatsApp: +92 330 5656560 (0330-5656560) — https://wa.me/923305656560
+- Landline: +92 51 5418299 (from Instagram business info)
+- Email: dhanialenterprises@yahoo.com
+- Hours (directory): Sun-Thu 9:00 AM-6:00 PM; Sat 9:00 AM-7:30 PM; Friday not listed — confirm.
+- Facebook: https://www.facebook.com/dhanialenterprises (~1.1K followers, Dec 2026)
+- Instagram: https://www.instagram.com/dhanialenterprises (405 followers, 190 posts, public, not verified, checked 19 Dec 2026)
+- Listed website in Instagram bio: http://www.dhanialenterprises.com/ — no live own website found in Dec 2026 checks; confirm if domain is theirs / should host demo.
+- Portals: Zameen (agency "Daniyal Enterprises"), Lamudi, RealProperty.pk, branches.pk, AR Empires dealer guide.
+- No Google rating/reviews found 19 Dec 2026 — do not invent reviews/testimonials.
+- Voice: English + Urdu mix, patriotic/Islamic greeting posts (Eid, Ramzan, Defence Day, Independence Day), overseas-Pakistani focus, "serious buyers only", installment-plan investment angles.
